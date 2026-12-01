@@ -4,7 +4,10 @@
         android:allowBackup="true"
         android:label="Vusic"
         android:theme="@android:style/Theme.Material.NoActionBar"
-        android:supportsRtl="true">
+        android:supportsRtl="true"
+        android:icon="@drawable/vusic_icon"
+        android:roundIcon="@drawable/vusic_icon">
+
         <activity
             android:name=".MainActivity"
             android:exported="true">
