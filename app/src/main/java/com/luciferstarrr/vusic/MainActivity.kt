@@ -245,7 +245,7 @@ fun VusicHome() {
 }
 
 @Composable
-fun MusicCard(title: String, subtitle: String, symbol: String) {
+fun RowScope.MusicCard(title: String, subtitle: String, symbol: String) {
     Surface(
         color = SurfaceDark,
         shape = RoundedCornerShape(18.dp),
